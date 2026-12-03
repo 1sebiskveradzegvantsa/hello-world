@@ -1,1 +1,1 @@
-# hello-world
+hi!i am students exploring Github. # hello-world
